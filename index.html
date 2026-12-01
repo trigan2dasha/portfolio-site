@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Даша Коновалова — Graphic Communication Designer</title>
+<meta name="description" content="Я Даша, коммуникационный и графический дизайнер. Работаю с айдентикой, экспериментальной типографикой, анимацией, диджитал и веб-дизайном.">
+<link rel="icon" href="favicon/favicon.png">
+<style>
+@font-face{font-family:"PT Root UI";src:url("fonts/pt-root-ui-bold.woff2") format("woff2");font-weight:700;font-display:block;ascent-override:80%;descent-override:20%;line-gap-override:0%}
+@font-face{font-family:"Sholotch Zoo";src:url("fonts/sholotch-zoo.ttf") format("truetype");font-display:block;ascent-override:80%;descent-override:20%;line-gap-override:0%}
+@font-face{font-family:"PT Root UI";src:url("fonts/pt-root-ui-medium.woff") format("woff");font-weight:500;font-display:block;ascent-override:80%;descent-override:20%;line-gap-override:0%}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#F5F5F5;color:#000;font:700 14px/17.346px "PT Root UI",sans-serif;text-transform:uppercase;-webkit-font-smoothing:antialiased}
+a,button{color:inherit;font:inherit;text-transform:inherit;text-decoration:none;background:none;border:0;cursor:pointer;transition:color .2s}
+.txt:hover{color:#555}
+:focus-visible{outline:1px solid #000;outline-offset:3px}
+
+/* ---------- hero (кадр 1440 × 760) ---------- */
+.hero{position:relative;height:809px;min-height:100svh;overflow:hidden}
+
+header{font-size:18px;line-height:1.239;position:fixed;top:0;left:0;right:0;height:60px;z-index:20;pointer-events:none}
+header .txt{position:absolute;top:39px;white-space:nowrap;pointer-events:auto;transition:color .25s}
+header .txt.light{color:#F5F5F5}
+header .txt.light:hover{color:#cfcfcf}
+.name{left:50px}
+.name i{display:inline-block;width:10px}
+.cv{left:296px}
+.contact{left:363px}
+
+.intro{position:absolute;left:50px;width:1190px;top:115px;font:500 45px/1.15 "PT Root UI",sans-serif;color:#262626;text-transform:none;z-index:1}
+.intro b{font:400 85px/0 "Sholotch Zoo",sans-serif}
+
+.scene{position:absolute;left:50%;top:436.5px;width:480px;height:287px;margin:-143.5px 0 0 -240px;perspective:1600px;z-index:2}
+.card{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:translateY(0) rotateY(0deg) rotateZ(-4deg);transition:transform .9s cubic-bezier(.6,0,.25,1)}
+.flipped .card{transform:translateY(-20px) rotateY(180deg) rotateZ(-4deg)}
+.face{position:absolute;inset:0;overflow:hidden;container-type:size;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.back{transform:rotateY(180deg)}
+.big{position:absolute;left:0;right:0;text-align:center;color:#fff;font:400 14.375cqw/11.6875cqw "Sholotch Zoo",sans-serif;text-transform:uppercase}
+.big span{display:block}
+.front .big{top:14.0104cqw}
+.front .big span:nth-child(2){transform:translateX(-1.4583cqw)}
+.back .big{top:17.198cqw}
+.corner{position:absolute;color:#fff;font-size:2.9167cqw;line-height:3.6138cqw;white-space:nowrap}
+.tl{left:4.375cqw;top:4.193cqw}
+.tr{right:4.375cqw;top:4.193cqw}
+.bl{left:4.375cqw;top:52.943cqw}
+.br{right:4.375cqw;top:52.943cqw}
+.flip{font-size:18px;position:absolute;left:50%;top:618px;transform:translateX(-50%);z-index:3;white-space:nowrap}
+
+/* ---------- нижнее меню ---------- */
+nav{position:fixed;left:0;right:0;bottom:0;z-index:20;transition:transform .35s cubic-bezier(.6,0,.25,1)}
+nav.hidden{transform:translateY(100%)}
+nav a{display:block;height:26.5px;line-height:26.5px;font-size:18px;text-align:center;background:var(--c);transition:background-color .2s}
+nav a:hover{background:color-mix(in srgb,var(--c) 85%,#fff)}
+
+/* ---------- кейсы: сетка 12 колонок, поля 50, gutter 15 ---------- */
+#end,#end2{height:1px}
+
+
+
+:root{--k:calc(100vw / 1440)}
+/* ---- основная страница: 12 колонок, поля 100, gutter 20 (1 колонка = 85) ---- */
+.shot{display:block;width:100%;height:auto;background:#e4e4e4}
+.band{height:calc(290*var(--k));padding:calc(60*var(--k)) calc(100*var(--k)) 0;background:var(--c);color:#2f2f30;text-transform:none;font:500 calc(45*var(--k))/1.15 "PT Root UI",sans-serif;box-sizing:border-box}
+.band b{font:400 calc(85*var(--k))/0 "Sholotch Zoo",sans-serif;text-transform:uppercase}
+.cases,.works{text-transform:none;color:#2f2f30}
+.case{display:block;color:#2f2f30}
+.case img{display:block;width:100%;height:auto}
+.cap{margin:calc(24*var(--k)) 0 0;font:500 calc(24*var(--k))/1.25 "PT Root UI",sans-serif;transition:color .25s}
+.case:hover .cap{color:#555}
+.c1{margin:calc(100*var(--k)) calc(100*var(--k)) 0}.c1 .cap{font-size:calc(35*var(--k));margin-top:calc(32*var(--k))}
+.cols{display:grid;grid-template-columns:calc(505*var(--k)) calc(125*var(--k)) calc(710*var(--k));padding-left:calc(100*var(--k));row-gap:calc(80*var(--k));margin-top:calc(80*var(--k));align-items:start}
+.cols .c2,.cols .c4{grid-column:1}.cols .c3,.cols .c5{grid-column:3}.cols .c4{margin-top:calc(100*var(--k))}
+.postmock{margin-top:calc(100*var(--k))}
+.posters{margin-top:calc(100*var(--k))}
+.ptitle,.psub,.pcap{display:none}
+.pair{position:relative;height:calc(890*var(--k));margin-top:calc(100*var(--k))}
+.pair img{position:absolute;display:block;height:auto}
+.pair .big{left:0;top:0;width:calc(710*var(--k))}.pair .small{right:calc(100*var(--k));top:calc(80*var(--k));width:calc(505*var(--k))}
+.gloves,.fish{margin:calc(80*var(--k)) calc(100*var(--k)) 0}.gloves img,.fish video{display:block;width:100%;height:auto}
+.fish .cap{margin-top:calc(24*var(--k))}
+.prag{display:grid;grid-template-columns:calc(396*var(--k)) calc(396*var(--k)) calc(400*var(--k));grid-template-rows:calc(396*var(--k)) auto;column-gap:calc(24*var(--k));margin:calc(80*var(--k)) calc(100*var(--k)) 0}
+.prag img{display:block;width:100%;height:auto}
+.prag .t{grid-column:3;grid-row:1/3;align-self:start}.prag .cap{grid-column:1/3;grid-row:2}
+.btn{margin:calc(80*var(--k)) 0 0 calc(730*var(--k));width:calc(710*var(--k))}.btn img{display:block;width:100%;height:auto}
+.about{position:relative;margin-top:calc(100*var(--k));height:calc(1160*var(--k));text-transform:none;color:#2f2f30}
+.stay{position:absolute;left:0;right:0;top:calc(370*var(--k));text-align:center;font:400 calc(436*var(--k))/.78 "Sholotch Zoo",sans-serif;color:#fff;text-transform:uppercase;pointer-events:none}
+.kc{top:calc(124*var(--k))!important}
+.contacts{top:calc(1102*var(--k))!important}
+
+/* ---------- работы ---------- */
+.pstage{position:sticky;overflow:hidden;width:100%}
+.pblock{position:relative;width:100%}
+.ptitle,.psub,.pcap{position:absolute;margin:0}
+.pcap{transition:opacity .25s}
+.pp{position:absolute;left:0;top:0;margin:0;transform-origin:0 0;transition:transform .7s cubic-bezier(.6,0,.25,1),opacity .5s;will-change:transform}
+.pp img{display:block;width:100%;height:auto}
+.pp figcaption{display:none}
+.pp.thumb{cursor:pointer}
+.tcol{display:flex;flex-direction:column;gap:15px}
+
+/* ---------- обо мне ---------- */
+.kc{position:absolute;left:0;top:0;width:100%;height:1100px;overflow:hidden;pointer-events:none}
+.kcs{position:absolute;left:0;top:0;width:1440px;height:1100px;transform-origin:0 0}
+.kg,.kb{position:absolute;left:0;top:0;transform-origin:0 0}
+.kimg{position:absolute;display:block;height:auto;pointer-events:auto;touch-action:pan-y;user-select:none;-webkit-user-drag:none;cursor:grab}
+.kimg:active{cursor:grabbing}
+.ksingle{left:-216px;top:-20px;width:432px}
+.contacts{position:absolute;top:1074px;left:50%;transform:translateX(-50%);display:flex;gap:70px;white-space:nowrap;font:700 18px/22.3px "PT Root UI",sans-serif;text-transform:uppercase}
+#end3{position:absolute;left:0;right:0;bottom:150px;height:1px}
+
+@media (max-width:760px){
+  .hero{height:auto;padding:104px 16px 125px;display:flex;flex-direction:column;align-items:center}
+  header{background:transparent;height:56px;pointer-events:none;mix-blend-mode:difference}
+  header .txt{color:#fff}
+  header .txt.light{color:#fff}
+  .name{left:16px}.contact{right:16px}.cv{right:118px}
+  .intro{position:relative;left:auto;right:auto;top:auto;width:100%;font-size:18px;line-height:23.4px}
+  .scene{position:relative;left:auto;top:auto;margin:58px 0 0;width:min(80vw,420px);height:auto;aspect-ratio:480/287}
+  .flipped .card{transform:rotateY(180deg) rotateZ(-4deg)}
+  .corner{display:none}
+  .flip{position:relative;left:auto;top:auto;transform:none;margin-top:28px}
+  .works{margin-top:60px}
+  .tiles{display:block;padding:0 16px;margin-top:60px}
+  .tgrid{margin-top:30px;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:10px}
+  .tcol{gap:10px}
+  .kc{position:relative;margin-top:50px}
+  .ksingle{top:-50px}
+  .contacts{position:static;transform:none;flex-direction:column;align-items:center;gap:0;margin-top:40px}
+  .contacts .txt{min-height:44px;display:inline-flex;align-items:center}
+  .kc{overflow:visible}
+  .posters .pstage{position:relative;top:auto!important;height:auto!important;overflow:visible;width:100%}
+  .posters .pblock{height:auto!important;display:flex;flex-direction:column;gap:24px;padding:0 16px}
+  .posters .ptitle,.posters .psub,.posters .pcap{position:static;width:auto!important;white-space:normal;overflow-wrap:anywhere}
+  .posters .ptitle{font-size:34px;line-height:1.12;margin:0}
+  .posters .psub{font-size:16px;line-height:1.239;margin:0 0 8px}
+  .posters .pp{position:relative!important;left:auto!important;top:auto!important;width:100%!important;opacity:1!important;transform:none!important;transition:none!important}
+  .posters .pp img{width:100%;height:auto;object-fit:contain}
+  .posters .pp figcaption{display:block;margin-top:24px;font:500 16px/1.239 "PT Root UI",sans-serif;text-transform:none;overflow-wrap:anywhere}
+  .posters .pcap{display:none}
+  #end3{bottom:100px}
+  br.d{display:none}
+  .shot{width:100%}
+  .c1{margin:32px 16px 0}.c1 .cap{font-size:22px;margin-top:16px}
+  .cols{display:flex;flex-direction:column;padding:0 16px;gap:40px;margin-top:40px}
+  .cols .c4{margin-top:0}
+  .cap{font-size:16px;margin-top:16px}
+  .postmock{margin-top:48px}
+  .posters{margin-top:40px}
+  .pp figcaption{display:none!important}
+  .pair{height:auto;display:flex;flex-direction:column;gap:24px;padding:0 16px;margin-top:40px}
+  .pair img{position:static!important;width:100%!important}
+  .gloves,.fish{margin:24px 16px 0}
+  .prag{display:flex;flex-direction:column;gap:16px;margin:24px 16px 0}
+  .btn{margin:24px 16px 0;width:auto}
+  .about{height:auto;margin-top:48px;overflow-x:clip}
+  .stay{position:static;margin:28px 0 0;font-size:41vw;line-height:.78}
+  .kc{margin-top:-46vw}
+  .contacts{font-size:14px;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 12px;padding:0 16px;margin-top:24px}
+  header{font-size:14px}.cv{left:auto;right:118px}.contact{left:auto}
+  .hero{height:auto}
+  .intro{font-size:26px;line-height:1.2;padding-top:0}.intro b{font-size:64px}
+  .scene{aspect-ratio:480/287}
+  .flip{font-size:16px}
+  .band{height:auto;padding:24px 16px 28px;font-size:20px;line-height:1.25}.band b{font-size:52px}
+  .kc{top:auto!important}
+}
+.no-motion *{transition-duration:.01ms!important}
+.no-motion{scroll-behavior:auto}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <a class="txt name" href="#top">Дарья<i></i>Коновалова</a>
+  <a class="txt cv" href="cv/cv.pdf" target="_blank" rel="noopener">CV</a>
+  <a class="txt contact" href="https://t.me/coolbritania" target="_blank" rel="noopener">Связаться</a>
+</header>
+
+<main class="hero" id="hero">
+    <p class="intro">Привет, я <b>Даша</b>, графический и коммуникационный дизайнер. Работаю с айдентикой, типографикой, анимацией, диджитал и веб-дизайном</p>
+
+  <div class="scene">
+    <div class="card">
+      <div class="face front">
+        <img src="img/portrait-blur.jpg" alt="">
+        <div class="big"><span>Graphic</span><span>Communication</span><span>Designer</span></div>
+      </div>
+      <div class="face back" id="back" inert>
+        <img src="img/portrait-sharp.jpg" alt="Даша Коновалова">
+        <div class="big"><span>Даша</span><span>Коновалова</span></div>
+        <a class="corner tl" href="https://www.behance.net/dariacoolbritania" target="_blank" rel="noopener">Behance</a>
+        <a class="corner tr" href="https://www.linkedin.com/in/daria-konovalova-104b73434/" target="_blank" rel="noopener">Linked in</a>
+        <button class="corner bl" id="phone" type="button" data-copy="+79961833827">+7 996 183 38 27</button>
+        <button class="corner br" id="mail" type="button" data-copy="dakon24@mail.ru">Mail</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="txt flip" id="flip" type="button" aria-expanded="false" aria-controls="back">Перевернуть</button>
+</main>
+
+<section class="cases" id="cases" aria-label="Кейсы">
+  <video class="shot" src="img/shot.mp4" poster="img/shot-poster.jpg" autoplay muted loop playsinline preload="auto" width="1440" height="757" aria-hidden="true"></video>
+  <div class="band" style="--c:#FF99FA"><p>В своих <b>КЕЙСАХ</b> я особое внимание уделяю концепции<br class="d"> и беру вдохновение в визуальной культуре: от музыки<br class="d"> до моды, и верю в мультидисциплинарный подход</p></div>
+  <a class="case c1" href="https://www.behance.net/gallery/255251657/REZHETGLAZ-Festival-of-Visual-Programming" target="_blank" rel="noopener"><img data-l="01-rezhet-glaz.jpg" src="img/cases/01-rezhet-glaz.jpg" width="2480" height="1400" alt="Фестиваль визуального программирования"><p class="cap">Режет глаз. Айдентика и продвижение<br class="d"> фестиваля визуального программирования</p></a>
+  <div class="cols">
+   <a class="case c2" href="https://www.behance.net/gallery/255206349/generadar-festival-cifrovoj-sredy" target="_blank" rel="noopener"><img data-l="02-generadar.jpg" src="img/cases/02-generadar.jpg" width="1010" height="1010" alt="Фестиваль цифровой среды" loading="lazy"><p class="cap">Генерадар. Айдентика и продвижение<br class="d"> фестиваля цифровой среды</p></a>
+   <a class="case c3" href="https://www.behance.net/gallery/246237421/neotrazimye-suvenirnaja-produkcija" target="_blank" rel="noopener"><img data-l="03-neotrazimye.jpg" src="img/cases/03-neotrazimye.jpg" width="1420" height="1780" alt="Сувенирная продукция" loading="lazy"><p class="cap">Неотразимые. Территориальный брендинг,<br class="d"> айдентика для творческого объединения<br class="d"> и сувенирная продукция</p></a>
+   <a class="case c4" href="https://www.behance.net/gallery/246239081/nastolnaja-igra-chu" target="_blank" rel="noopener"><img data-l="04-chu.jpg" src="img/cases/04-chu.jpg" width="1010" height="1010" alt="Настольная игра" loading="lazy"><p class="cap">Чу! Механика и визуальное<br class="d"> оформление настольной игры</p></a>
+   <a class="case c5" href="https://www.behance.net/gallery/239960775/ajdentika-festivalja-aktivnogo-otdyha-letuchka" target="_blank" rel="noopener"><img data-l="05-letuchka.jpg" src="img/cases/05-letuchka.jpg" width="1420" height="1780" alt="Фестиваль активного отдыха" loading="lazy"><p class="cap">Летучка. Айдентика и продвижение<br class="d"> фестиваля активного отдыха</p></a>
+  </div>
+  <img class="shot postmock" src="img/works/postery-mock.jpg" width="2880" height="1716" alt="Мокапы постеров" loading="lazy">
+  <div id="end"></div>
+</section>
+
+<section class="works" id="works" aria-label="Работы">
+  <div class="band" style="--c:#8FAEFD"><p>В своих <b>РАБОТАХ</b> я люблю экспериментировать<br class="d"> с типографикой и необычными материалами.<br class="d"> Уже год я изучаю TouchDesigner для создания визуалов</p></div>
+  <div class="posters" id="posters">
+    <div class="pstage" id="pstage">
+      <div class="pblock" id="pblock">
+        <h2 class="ptitle" id="ptitle"></h2>
+        <p class="psub" id="psub"></p>
+      <figure class="pp"><img data-l="poster-01.jpg" src="img/works/posters/poster-01.jpg" width="1049" height="1399" alt="Постер 1"><figcaption>Постер 1</figcaption></figure>
+      <figure class="pp"><img data-l="poster-02.jpg" src="img/works/posters/poster-02.jpg" width="981" height="1307" alt="Постер 2"><figcaption>Постер 2</figcaption></figure>
+      <figure class="pp"><img data-l="poster-03.jpg" src="img/works/posters/poster-03.jpg" width="981" height="1307" alt="Постер 3" loading="lazy"><figcaption>Постер 3</figcaption></figure>
+      <figure class="pp"><img data-l="poster-04.jpg" src="img/works/posters/poster-04.jpg" width="981" height="1307" alt="Постер 4" loading="lazy"><figcaption>Постер 4</figcaption></figure>
+      <figure class="pp"><img data-l="poster-05.jpg" src="img/works/posters/poster-05.jpg" width="981" height="1307" alt="Постер 5" loading="lazy"><figcaption>Постер 5</figcaption></figure>
+      <figure class="pp"><img data-l="poster-06.jpg" src="img/works/posters/poster-06.jpg" width="981" height="1307" alt="Постер 6" loading="lazy"><figcaption>Постер 6</figcaption></figure>
+      <figure class="pp"><img data-l="poster-07.jpg" src="img/works/posters/poster-07.jpg" width="981" height="1307" alt="Постер 7" loading="lazy"><figcaption>Постер 7</figcaption></figure>
+      <figure class="pp"><img data-l="poster-08.jpg" src="img/works/posters/poster-08.jpg" width="981" height="1307" alt="Постер 8" loading="lazy"><figcaption>Постер 8</figcaption></figure>
+        <p class="pcap" id="pcap"></p>
+      </div>
+    </div>
+  </div>
+  <div class="pair"><img class="big" src="img/works/mock-big.jpg" width="1420" height="1780" alt="Мокап постера" loading="lazy"><img class="small" src="img/works/mock-small.jpg" width="1010" height="1334" alt="Мокап постера" loading="lazy"></div>
+  <div class="gloves"><img src="img/works/mock-gloves.jpg" width="2480" height="1396" alt="Мокап перчатки" loading="lazy"></div>
+  <div class="fish"><video src="img/fish.mp4" poster="img/fish-poster.jpg" autoplay muted loop playsinline preload="metadata" width="1240" height="700" aria-label="Дизкус"></video><p class="cap">Дизкус. Аудиореактивный визуал<br class="d"> для интервью гостей</p></div>
+  <div class="prag">
+    <img src="img/works/prag-1.jpg" width="794" height="792" alt="Грейд-детектор" loading="lazy">
+    <img src="img/works/prag-2.jpg" width="792" height="792" alt="Прагматрица" loading="lazy">
+    <img class="t" src="img/works/prag-3.jpg" width="800" height="1285" alt="Зарплата вычислятор" loading="lazy">
+    <p class="cap">Прагматика.<br> Форматы для социальных сетей</p>
+  </div>
+  <div class="btn"><img src="img/works/button.jpg" width="1420" height="798" alt="Кнопка. Анимация" loading="lazy"><p class="cap">Кнопка. Анимация</p></div>
+  <div id="tgrid" hidden></div>
+  <div id="end2"></div>
+</section>
+
+<section class="about" id="about" aria-label="Обо мне">
+  <div class="band" style="--c:#B3ADAD"><p>Фанфакт <b>ОБО МНЕ</b>: я создаю свой мерч и работаю<br class="d"> с полиграфией, акрилом и необычными формами<br class="d"> и материалами. Можете покрутить его тут :)</p></div>
+  <div class="stay" aria-hidden="true">STAY<br>IN TOUCH</div>
+  <div class="kc" id="kc" aria-hidden="true">
+    <div class="kcs" id="kcs">
+      <div class="kg" id="kg">
+        <img class="kimg ksingle" src="img/about/keychain.png" width="522" height="851" alt="" draggable="false">
+      </div>
+    </div>
+  </div>
+  <div class="contacts" id="contacts" role="group" aria-label="Контакты">
+    <a class="txt" href="https://www.behance.net/dariacoolbritania" target="_blank" rel="noopener">Behance</a>
+    <a class="txt" href="https://www.linkedin.com/in/daria-konovalova-104b73434/" target="_blank" rel="noopener">Linked in</a>
+    <button class="txt" type="button" data-copy="dakon24@mail.ru">Mail</button>
+    <button class="txt" type="button" data-copy="+79961833827">+7 996 183 38 27</button>
+  </div>
+  <div id="end3"></div>
+</section>
+
+<nav id="menu" aria-label="Разделы">
+  <a href="#cases" id="go-cases" style="--c:#FF99FA">Кейсы</a>
+  <a href="#works" id="go-works" style="--c:#8FAEFD">Работы</a>
+  <a href="#about" id="go-about" style="--c:#B3ADAD">Обо мне</a>
+</nav>
+
+<script>
+/* карта яркости картинок кейсов (32×32, 0 тёмное … 9 светлое) для смены цвета шапки */
+const LUM = {"01-rezhet-glaz.jpg": "3333333333333333333333333333333333333333333444333333333333333333333333344444444433333333333333333333344444444444433333333333333333334444444444444433333333333333333444444444454444433333333333333334444444444564444333333333333333344444444555754444333333333333333445665556657655645555554333333344777686688777676655454453333333344576889888898776545553333333333444667887768866654455543333333334445755777787786435455433333333334447757888777764453443333333333344467777876678654443333333333333344467877766787566564333333333333444576688877766654333333333333333444665679776656643333333333333334445757778755644433333333333333334447676686644443333333333333333344467657785445433333333333333333344486668656543333333333333333333344567665655333333333333333333333444544445543333333333333333333333444444334333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333", "02-generadar.jpg": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001111111111000000000000000000001111111111111110034000000000001111111111111111114560000000000011111111111111411156500000000000111111111111147311476000000000001111111111111785112411000000000011111111111138851134111000000000111111111111265313341110000000002111111122112442111211110000000042111114786111111111111110000000642111255883111111111111100000006653112448851111117611111000000067885354478511111157211111000000788677634373111112787111110000007866688446821113558881111100000088688887578211128888811111000000887788878762111158888211110000005867887667642222255752211100000044568874468732222233222222000000444466875467533562222222210000004444467787656788422222222100000044444445656578873322222220000000444444444445885333322222200000004444444444476433333332221000000044444444444444333333333200000000444444444444443333333331000000004444444444444443333333200000000044444444444444433333330000000000", "03-neotrazimye.jpg": "2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222322222222222222222222222222222357322222222222222222222222222223463232222222222222222222222223334732322222222222222222222222234367323232222222222222222222433583363132422222222222222222234333746742323222222222222222223333347477422122222222222222222223333684574222233222222222222222344333636743222222222222222222223533345477432221222322222222222235434865775323232123322222222222445458646752233212222322222222235443466446421322231232222222222354343454565213134322222222222224533438457753131332222222222222243334883577532312323222322222222333338833575212212132323222222324333387333762123332312222222223432333673335632231222222222222224223322633575223211312222334222241332224457663122332123212362211324323755677531122331323232622343333277423576321331222222323244433222573234462222312222122232344232224734435623333123332313423432321136333465233332243233223", "04-chu.jpg": "4445555555544455566666666678644444455555555444555666666666666554444455555554444555555555555544444444445544444443344333333333344433367777777777777777778877533344333897777777777777777744446333343337977777777676777777344362234433379777777667666657775445622444222797777766744665467776676334442227977777677557755677776453344423379777776756567566777754555555433797777776564455665777635655555447977777775665556577777766655577689776567765756655677777666555777897755567655665576367776666557778977755566444333544546766665577789776556433333343443467666655555797765564343333345444376666665558877655554554444444543666666555589776554445554554444336666665555797645444455443544433366666665557976554454444443322433566666655579765555345544432235456666665555797675542354443534455666666655557976765545534434455566666665555579766655655433524566666665554555797666566655434566666666655545557976666666666666666666666555566678776666666665555554444566665666775555444444455555554445666666666755555555555555555555556766666666555555555555444555555566666", "05-letuchka.jpg": "9999999999999999999999999999999989999999999999999999999999999999899999999999999999999999999999998899999999999999999999999999999998999999633368765566899999999999988999999322232222233579999999999889999998222222222222489999999999899999962385555556542899999999998898889623443362444428999999999988888878522222222223599999999999988888873364333333469999999999998888688779999877889999999999889988856587899999999999999998899998887535777999999888778888999999767665666667777788888888999999996532234423567888887889999999999987532444246788788899999999999999765323542356777888999999999999997765245545666677777878999999999977765667577778777788898999999999877887577777898788899999999999998888875777888889999999999999999998888747777888899999999999999999988887477778988999999999999999999888884777899998899999999999999998888847778999999889999999999999899888377899999999988999999999998998883788999999999998899999999999988847889999999999999889999999999998379999999999999999988999999999984799999999999999999998899999999847999999999999999999998889", "poster-01.jpg": "9999888999999999999999999999999972443529999999999999999999999999844498999999999999999899999999999999999999999998889997989999999999999999999999999999989999799999999999999999877777789788876778999999999999987777277777777777789999999988887677660677777777777899943642377656655505789889747789999214200015566665044010035047889960288600327666742381810000177789937899662046776351507520000777797037789997776661705079976457777872127779987464600030453041111116973147799960035141629997998307999777537951503983955259999994089999888744426259869763599999952899999999999999999999789999998767899999999999999999997689999777677999999999999999999985699997774779999999999999999999965888877766899999999999999999989855777788889999999999999999999999657777899999999999999999999999998667778988999999999999998999998877477899689999999999999999999987995899997599999999998899999998789977999999999877778999999998878999969999999997777779999999878999999789999999977777778999987899999999799999999877778877888789999999998999999999999999999999999999999999999999", "poster-02.jpg": "9985545568755999997559554445589992000110028103999800590001100029600799999897005991039900799970056008999999995007301999007999900591002332129993000089990012220019996433334699994337999933333346990000000000000000000000000000000000000000000000000000000000000000100322100311000000000000000000002002233223300000000000000000000003125222320000000000000000000000012212022000010000000000000000001012211422433333000000000000000002210223122221300000000000000000000000000000010000000000000000000000111000000000000000000000010000000000000000000000000000001620000000111000000000000000000157500000000000000000000000000000323000000000011110000000000000003530000000000000000000000000000166100000000000011100000000000000463000000000000000000000000000002200000000000000001100000000000033000000000000000000000000000001544000000000000000000000000000013530000000000000000000000000000226440000000000000000000000000004645200000000000000000000000000311010000000000000000000000000002343610000000000000000000000000000000000000000000000000000000000000000", "poster-03.jpg": "0000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000122111001000000010000000010111223211111100000000000000000011222220111276376376200000010000111111112013773773672000000011211100000000026526525510013421101420023001411021111441001001200000102500004100210001200000000110000231000012013100010000000351000022100000200141000143000000110000100017656266740310010000110010010001387765624812210000111111111111112899828995111111111111111111111127556575662222321111111111111111266663666411111111111111434424444311111111000000011111114434443342443111110011101111111122222111111111111110000001111111553661111111111111000000011111111111111111111111110011100111111111111111111111111100000001111111111111111111111111100000011111111111111111111111111011110111111111111111111111111110001101111111111111111111111111111111132111111111111111111111111111111221111111111111111111111111111112111111111111111111111111111111132", "poster-04.jpg": "9999999999999997777777777755545699877766688997877778878777233125887667774899777777777898774554468876677667897788888888898877877887766655547776678878888988888888986444556767776763455888998888889997776676777778877447789877778799977677777778887898887797777877998767667677777777789997897889779997666665666668889988898998876699876665444555687867766799986666978767623322335555555545557985559888766222233336666555544447975599986676666666666655455455444445998676666666666654555454555555559976666666666666545454545555544576425633541413222231444445545445404413125403044441233044455555553045131253030435412330445555544430441312640403166130455555665555304412121304044561467299888876573043125504540555765544787655457544214565134314335268729999999999444444633334357676566599998899993333346454444666667765999988999900100366666566767586556646777668001102676667875655767876667787680111038666667455669977455677887855443466565457777677665555468754333335888997878877898987888888885432479999888877877777666666886622222699999989899999999899998989", "poster-05.jpg": "9989899999941111000049999998989999888999889401101000498899988899984674698945211364423968756889899815867759443324341379659759579999412596576734234334566577957799988671599994311111013897899988999748835899930243241139976666665799577479998411111111487001132211999999998984112222114870222130019999999999841100100048824443322299999998999411111100499989999999988998999994111111114999998998899999999999941232222149999999999999999999898402143120489899999999999999998994021651204998899999999999999989940122221049989999999999999998899400111110499889999999999999988994100110114998899999999999999989940333422049989999999999999999889403488430498899999999999999999894035766304989999999999999999998941338954049899999999999999999989411457311498999999999999999889994101221104999789999999999999989940001111149989999999999999999898402444421489899999999998889998984036556304898999888999889998988841364463148889899988998997777788402655631488898999989988887787784015555114998989998899986978688840024421149889889889999989798899411111111499999898999", "poster-06.jpg": "3333333333333333899766777777779933433333455454448984333333333289333333344455555489943335763332793444453444555444799433463463328935343533344444438894337433743289344453333344444489943487458632893333433333333333899434887886328935555333222222338994355575463289344553321122113389953477776633993546633211221133899733888884359935754433112211338989435888733999343334333222233389898435763389993545345333333333898999533349999935676653333333337889999978999999335543333465666556689999999999993354353334688788767989999999899833456434346788887679999655554455333434353467888866699995334444343566654634676677666999954443433433555434346799996669998777777766335554353467999966699999999889993346543534679999767999999999999933555533346788877678899989998999334455643346666666953333333338893465464333334554799535555554389935668643333333448995375565553899334664333333333389953766666538993486574333333333799733333333399935444464433333338999854434569899357556667663333389999999999999993566565565533433898899889889889933333333333333338999999999999999", "poster-07.jpg": "9999999999999999999999999999999999899889989989989999999878688889999999999999999999999988887877999999998999999999999998879878878999999999998534535899997777778889989989999995566469899956666666799522222499974444799999564112667995115214999998998999995400354679952566249978877899999964002436899525552497333337999999763001569996155525973343378999999766666999993232299833433793111119766789999984148998335337932212299999999999898999995354499555453989999899998999998996359994323329899988999878877789999999961111499999989997777777798999999985468999999999977777777999889898999899999999999777767779999222232899988887776897777767799981146117999666656556986777779998912551189986655656669987777899999742247999976566677799998899999999999999999999989999777777777777777777777777777777776797777766667777776766666666666666977677666667677666666666666766679777666666666666666666666666666797776776888767778777776768776667876777788776678686777877687766669678686788767776867776886866666788778776878768778777776868776666676666666667766666666666666666", "poster-08.jpg": "8767788888888888888777777777777886555874578888888888888888755667877755557888888888888888888658888466654588888888888888888888888885656878888888888888888888888888744578888888888888888888888888888333788899999998898788889998897885758888899999979549955986597879857888888999999797699779977889897555588888899999999889998899889974557888889999999999899989999899756578888889999999998899889998898656666788888999999988999999999985556557888888999999999999997548864668888888889999999999986544387433588888888889999999999974444986668888888888889999999899967579845788888888888889999966799975788646888888888888889999766678554574555888888888888889997765565544864478867788888888888966556666658444688556888888877888998545655686556888878888767768877887745536888888888888885858887778887778678775688888888865755655665664667885655888888587665664655556436788865678888888667678656666557566888648887888887788655777677865667885555558888877887768676688868878877843478888666788778787688768888687544788887888888888888888886788888788888888888888888888888878"};
+
+/* неразрывные пробелы после коротких предлогов и союзов */
+const NB = /(^|[\s(«"])(в|во|к|ко|с|со|у|о|об|и|а|я|на|по|за|из|до|от|не|но|же|ли|бы|для|при|про|над|под)\s+/giu;
+document.querySelectorAll(".cap, .band p, .intro, .text h3, .text p, .ptitle, .psub, .pp figcaption, .tiles h2, .tdesc, .atext h2, .atext p").forEach(el => {
+  const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n;
+  while (n = w.nextNode()) n.nodeValue = n.nodeValue.replace(NB, "$1$2\u00A0").replace(NB, "$1$2\u00A0");
+});
+
+/* ---- карточка: переворачивается только по кнопке ---- */
+const hero = document.getElementById("hero"), back = document.getElementById("back"), flip = document.getElementById("flip");
+flip.addEventListener("click", () => {
+  const on = !hero.classList.contains("flipped");
+  hero.classList.toggle("flipped", on);
+  back.inert = !on;
+  flip.setAttribute("aria-expanded", String(on));
+});
+
+/* ---- телефон и почта: копируются, 2 секунды «Скопировано» ---- */
+document.querySelectorAll("[data-copy]").forEach(btn => {
+  const label = btn.textContent;
+  btn.addEventListener("click", async () => {
+    if (btn.classList.contains("txt")) btn.style.minWidth = btn.offsetWidth + "px";
+    try { await navigator.clipboard.writeText(btn.dataset.copy); } catch (e) {}
+    btn.textContent = "Скопировано";
+    setTimeout(() => btn.textContent = label, 2000);
+  });
+});
+
+/* ---- «Кейсы»: центр первого кейса — в центр экрана ---- */
+let navUntil = 0;
+document.getElementById("go-cases").addEventListener("click", e => {
+  e.preventDefault();
+  const r = document.querySelector(".case").getBoundingClientRect();
+  navUntil = performance.now() + 1500;
+  menu.classList.remove("hidden");
+  scrollTo({ top: r.top + scrollY + r.height / 2 - innerHeight / 2, behavior: smooth() });
+});
+
+/* ---- нижнее меню: прячется при скролле вниз, возвращается вверх и в конце «Чу!» ---- */
+const menu = document.getElementById("menu"); let lastY = scrollY, atEnd = false, wasIn = false;
+const ends = new Set();
+const endIO = new IntersectionObserver(es => {
+  es.forEach(e => e.isIntersecting ? ends.add(e.target) : ends.delete(e.target));
+  atEnd = ends.size > 0; if (atEnd) menu.classList.remove("hidden");
+});
+["end", "end2", "end3"].forEach(id => endIO.observe(document.getElementById(id)));
+function updateMenu() {
+  const y = scrollY;
+  if (SL && y >= getY0() && y <= getY0() + (N - 1) * step) { menu.classList.add("hidden"); wasIn = true; lastY = y; return; }
+  if (wasIn) { wasIn = false; menu.classList.remove("hidden"); lastY = y; return; }
+  if (Math.abs(y - lastY) >= 4 && performance.now() > navUntil) {
+    menu.classList.toggle("hidden", y > lastY && y > 40 && !atEnd);
+    lastY = y;
+  }
+}
+
+
+/* ---- «Работы»: постеры закрепляются, очередь меняется при прокрутке ---- */
+const mobile = matchMedia("(max-width:760px)");
+/* true: у тех, кто отключил анимации в системе, всё переключается мгновенно; false: анимации у всех */
+const RESPECT_REDUCED_MOTION = true;
+const reduce = { matches: RESPECT_REDUCED_MOTION && matchMedia("(prefers-reduced-motion:reduce)").matches };
+document.documentElement.classList.toggle("no-motion", reduce.matches);
+const smooth = () => reduce.matches ? "auto" : "smooth";
+const works = document.getElementById("works"), posters = document.getElementById("posters"),
+      pstage = document.getElementById("pstage"), pblock = document.getElementById("pblock"),
+      ptitle = document.getElementById("ptitle"), psub = document.getElementById("psub"), pcap = document.getElementById("pcap");
+const setK = () => document.documentElement.style.setProperty("--k", (document.documentElement.clientWidth / 1440) + "px"); setK(); addEventListener("resize", setK);
+const pp = [...document.querySelectorAll(".pp")], N = pp.length, RATIO = 1867 / 1400;
+const CAPS = pp.map(f => f.querySelector("figcaption").textContent);
+let SL = null, E = null, X = null, step = 1, Hb = 0, cur = -1, capT;
+
+function put(el, x, y, w) { el.style.left = x + "px"; el.style.top = y + "px"; if (w) el.style.width = w + "px"; }
+function geometry() {
+  const W = pstage.clientWidth || innerWidth;
+  let lw, lh, L, T1, T2, tY;
+  if (!mobile.matches) {
+    // Desktop layout follows the supplied 1440px reference artboard.
+    const q = W / 1440;
+    lw = 524 * q; lh = 699 * q;
+    const sk = 490 / 524, sy = (699 - 699 * sk) / 2 * q;
+    pp.forEach(el => { el.style.width = lw + 'px'; });
+    SL = [{ x: 816 * q, y: 0, k: 1, o: 1, z: 20 }];
+    for (let i = 1; i < N; i++) SL.push({ x: (730 - 85 * (i - 1)) * q, y: sy, k: sk, o: 1, z: 20 - i });
+    E = { x: -700 * q, y: sy, k: sk, o: 1, z: 1 };
+    X = { x: -700 * q, y: sy, k: sk, o: 0, z: 1 };
+    Hb = 699 * q;
+    return;
+  }
+  // Keep the existing responsive mobile composition unchanged.
+  const gap = 10, margin = 16;
+  lw = (W - 2 * margin - 2 * gap) / 3;
+  lh = lw * RATIO;
+  L = { x: margin, y: 123.2 };
+  T1 = { x: margin + lw + gap, y: L.y };
+  T2 = { x: margin + 2 * (lw + gap), y: L.y };
+  tY = L.y;
+  put(ptitle, margin, 0); put(psub, margin, 59.6, W - 2 * margin);
+  put(pcap, margin, L.y + lh + 50, W - 2 * margin);
+  ptitle.style.fontSize = '';
+  psub.style.fontSize = '';
+  pcap.style.fontSize = '';
+  Hb = L.y + lh + 50 + 21;
+  SL = [{ ...L, k: 1, o: 1, z: 3 }, { ...T1, k: 1, o: 1, z: 2 }, { ...T2, k: 1, o: 1, z: 2 }];
+  E = { x: W + 30, y: tY, k: 1, o: 1, z: 1 }; X = { x: L.x - 70, y: L.y, k: 1, o: 0, z: 1 };
+  pp.forEach(el => el.style.width = lw + 'px');
+}
+function setT(el, s, anim) {
+  el.style.transition = anim ? "" : "none";
+  el.style.transform = `translate(${s.x}px,${s.y}px) scale(${s.k})`;
+  el.style.opacity = s.o; el.style.zIndex = s.z;
+}
+function swapCaption(t, snap) {
+  clearTimeout(capT);
+  if (snap) { pcap.textContent = t; pcap.style.opacity = 1; return; }
+  pcap.style.opacity = 0; capT = setTimeout(() => { pcap.textContent = t; pcap.style.opacity = 1; }, 250);
+}
+function render(s, snap) {
+  pp.forEach((el, i) => {
+    const r = (i - s + N) % N, was = el._r, slot = r < SL.length ? SL[r] : E;
+    if (snap || was === undefined) { clearTimeout(el._t); setT(el, slot, false); }
+    else if (was < SL.length && r >= SL.length) { setT(el, X, true); clearTimeout(el._t); el._t = setTimeout(() => setT(el, E, false), 750); }
+    else if (was >= SL.length && r < SL.length) { clearTimeout(el._t); setT(el, E, false); void el.offsetWidth; setT(el, slot, true); }
+    else if (r < SL.length) setT(el, slot, true);
+    el._r = r;
+    const thumb = r >= 1 && r < SL.length;
+    el.classList.toggle("thumb", thumb);
+    el.tabIndex = thumb ? 0 : -1;
+    el.setAttribute("aria-hidden", r >= SL.length ? "true" : "false");
+    if (thumb) { el.setAttribute("role", "button"); el.setAttribute("aria-label", "Показать " + CAPS[i]); }
+    else { el.removeAttribute("role"); el.removeAttribute("aria-label"); }
+  });
+  cur = s; swapCaption(CAPS[s], snap);
+}
+function getY0() { return posters.getBoundingClientRect().top + scrollY - parseFloat(pstage.style.top || 0); }
+function updatePosters(force) {
+  if (mobile.matches) return;
+  if (!SL) return;
+  const s = Math.max(0, Math.min(N - 1, Math.round((scrollY - getY0()) / step)));
+  if (s !== cur || force) render(s, force);
+}
+function layoutPosters() {
+  if (mobile.matches) {
+    posters.style.height = "auto";
+    pstage.style.position = "relative"; pstage.style.top = "auto"; pstage.style.height = "auto";
+    pblock.style.height = "auto";
+    pp.forEach(el => { el.style.position = "relative"; el.style.left = "auto"; el.style.top = "auto"; el.style.width = "100%"; el.style.opacity = "1"; el.style.transform = "none"; el.style.zIndex = "auto"; });
+    pcap.textContent = CAPS[0]; pcap.style.opacity = "1";
+    return;
+  }
+  posters.style.height = "";
+  pstage.style.position = ""; pstage.style.top = ""; pstage.style.height = "";
+  pblock.style.height = "";
+  pp.forEach(el => { el.style.position = ""; el.style.left = ""; el.style.top = ""; el.style.transform = ""; el.style.zIndex = ""; });
+  geometry();
+  step = innerHeight * (mobile.matches ? .5 : .7);
+  posters.style.height = Hb + (N - 1) * step + "px";
+  pblock.style.height = Hb + "px"; pstage.style.height = Hb + "px";
+  pstage.style.top = Math.min(mobile.matches ? 26 : 70, innerHeight - Hb - 24) + "px";
+  updatePosters(true);
+}
+pp.forEach((el, i) => {
+  const go = () => { if (el.classList.contains("thumb")) scrollTo({ top: getY0() + i * step + 1, behavior: smooth() }); };
+  el.addEventListener("click", go);
+  el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+});
+document.getElementById("go-works").addEventListener("click", e => {
+  e.preventDefault(); navUntil = performance.now() + 1500; menu.classList.remove("hidden");
+  const top = getY0() + 1;
+  scrollTo({ top, behavior: smooth() });
+});
+
+/* ---- плитка: 4 колонки на десктопе, 2 на телефоне (по порядку, выравнивая высоту) ---- */
+const tgrid = document.getElementById("tgrid"), tiles = [...tgrid.querySelectorAll(".tile")];
+function layoutTiles() {
+  const n = mobile.matches ? 2 : 4, h = Array(n).fill(0);
+  const cols = Array.from({ length: n }, () => Object.assign(document.createElement("div"), { className: "tcol" }));
+  tiles.forEach(t => {
+    let c; if (n === 4) c = +t.dataset.col - 1; else { c = h[0] <= h[1] ? 0 : 1; h[c] += +t.dataset.r + .03; }
+    cols[c].appendChild(t);
+  });
+  tgrid.replaceChildren(...cols);
+}
+layoutTiles(); layoutPosters();
+mobile.addEventListener("change", () => { layoutTiles(); layoutPosters(); layoutAbout(); onScroll(); });
+let lastW = innerWidth, lastH = innerHeight;
+addEventListener("resize", () => {
+  if (innerWidth !== lastW || Math.abs(innerHeight - lastH) > 120) { lastW = innerWidth; lastH = innerHeight; layoutPosters(); layoutAbout(); }
+});
+
+
+/* ---- «Обо мне»: цельный брелок на верхней точке подвеса ---- */
+const kc = document.getElementById("kc"), kcs = document.getElementById("kcs"), kg = document.getElementById("kg");
+const HX = 720, HY = 243;
+let ksc = 1, a1 = 0, v1 = 0, kdrag = false, ktgt = 0, kraf = 0, klast = 0, kstart = null, kmoved = false;
+function layoutAbout() {
+  const W = kc.clientWidth;
+  if (!mobile.matches) { ksc = W / 1440; kcs.style.transform = `scale(${ksc})`; kc.style.height = 1100 * ksc + "px"; }
+  else { ksc = Math.min(.75, (W - 32) / 522); kcs.style.transform = `translate(${W / 2 - HX * ksc}px,-38px) scale(${ksc})`; kc.style.height = (977 * ksc - 18) + "px"; }
+}
+function paintK() { kg.style.transform = `translate(${HX}px,${HY}px) rotate(${a1}rad)`; }
+function stepK(t) {
+  const dt = Math.min(.033, (t - klast) / 1000 || .016); klast = t;
+  const idleAngle = kdrag ? 0 : Math.sin(t * .00135) * .028;
+  let acc1 = -18 * (a1 - idleAngle) - 1.25 * v1;
+  if (kdrag) acc1 += 155 * (ktgt - a1) - 11 * v1;
+  v1 += acc1 * dt; a1 += v1 * dt; paintK();
+  kraf = requestAnimationFrame(stepK);
+}
+function kick() { if (!kraf) { klast = performance.now(); kraf = requestAnimationFrame(stepK); } }
+function klocal(e) { const r = kcs.getBoundingClientRect(); return { x: (e.clientX - r.left) / ksc, y: (e.clientY - r.top) / ksc }; }
+function kangle(p) { return Math.max(-.8, Math.min(.8, -Math.atan2(p.x - HX, Math.max(30, p.y - HY)))); }
+if (!reduce.matches) document.querySelectorAll(".ksingle").forEach(img => {
+  img.addEventListener("pointerdown", e => { img.setPointerCapture(e.pointerId); kdrag = true; kmoved = false; kstart = { x: e.clientX, y: e.clientY }; ktgt = kangle(klocal(e)); kick(); });
+  img.addEventListener("pointermove", e => { if (!kdrag) return; if (Math.hypot(e.clientX - kstart.x, e.clientY - kstart.y) > 6) kmoved = true; ktgt = kangle(klocal(e)); });
+  const end = e => { if (!kdrag) return; kdrag = false; if (!kmoved && (e.type === "pointerup" || e.type === "pointercancel")) v1 += (klocal(e).x < HX ? -1 : 1) * 3.5; kick(); };
+  img.addEventListener("pointerup", end); img.addEventListener("pointercancel", end);
+});
+if (!reduce.matches) kick();
+document.getElementById("go-works").addEventListener("click", e => {
+  if (!mobile.matches) return;
+  e.preventDefault();
+  const target = document.getElementById("posters");
+  if (target) scrollTo({ top: target.getBoundingClientRect().top + scrollY, behavior: smooth() });
+});
+document.getElementById("go-about").addEventListener("click", e => {
+  e.preventDefault(); navUntil = performance.now() + 1500; menu.classList.remove("hidden");
+  scrollTo({ top: document.getElementById("about").getBoundingClientRect().top + scrollY, behavior: smooth() });
+});
+layoutAbout(); paintK();
+
+/* ---- шапка: светлеет там, где под ней тёмные участки картинок ---- */
+const heads = [...document.querySelectorAll("header .txt")];
+const pics = [...document.querySelectorAll(".case img, .pp img, .tile img")];
+function isDark(el, rects) {
+  const r = el.getBoundingClientRect(); let dark = 0, total = 0;
+  for (const fy of [.35, .65]) for (let i = 0; i < 9; i++) {
+    const x = r.left + r.width * (i + .5) / 9, y = r.top + r.height * fy; total++;
+    for (let k = 0; k < pics.length; k++) {
+      const p = rects[k];
+      if (x >= p.left && x <= p.right && y >= p.top && y <= p.bottom) {
+        const cx = Math.min(31, ((x - p.left) / p.width * 32) | 0), cy = Math.min(31, ((y - p.top) / p.height * 32) | 0);
+        if (+((LUM[pics[k].dataset.l]||"")[cy * 32 + cx] ?? 9) <= 4) dark++;
+        break;
+      }
+    }
+  }
+  return dark * 2 > total;
+}
+function updateHeader() {
+  if (mobile.matches) { heads.forEach(h => h.classList.remove("light")); return; }
+  const rects = pics.map(p => p.getBoundingClientRect());
+  heads.forEach(h => h.classList.toggle("light", isDark(h, rects)));
+}
+
+let ticking = false;
+function onScroll() {
+  if (ticking) return; ticking = true;
+  requestAnimationFrame(() => { updateMenu(); updatePosters(); updateHeader(); ticking = false; });
+}
+addEventListener("scroll", onScroll, { passive: true });
+addEventListener("resize", onScroll);
+addEventListener("load", () => { layoutPosters(); updateHeader(); });
+updateHeader();
+</script>
+</body>
+</html>
